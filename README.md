@@ -158,6 +158,7 @@ Where is that satellite right now, and when will it pass over me?
 ### Structured Courses
 - 🟡 [Spacecraft Dynamics & Control — Coursera (CU Boulder)](https://www.coursera.org/specializations/spacecraft-dynamics-control) — Hanspeter Schaub's attitude dynamics specialisation; free to audit
 - 🟡 [ESA Academy](https://www.esa.int/Education/ESA_Academy) — training courses and hands-on programmes for university students in ESA member states
+- 🟢 [Flight Forces — Sidechair](https://sidechair.io/courses/flight-forces/) — self-paced physics from units and equations to a two-stage rocket's liftoff and landing; free, no account
 
 ---
 
